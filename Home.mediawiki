@@ -18,11 +18,10 @@ Valorant, un jeux sorti en 2020, développé par RIOT GAMES depuis 2014 est un F
 |}.
 
 
-les habitants, appelés '' Américains '' depuis le {{s|XX|e}}, sont parfois appelés '' [[États-Uniens]] ''<ref>note 1 </ref>.
-[[Category:Example]]
+les habitants, appelés '' Américains '' depuis le {{s|XX|e}}, sont parfois appelés '' [[États-Uniens]] ''<ref> {{Cite web |url=https://exemple.com |title=Exemple d'article |author=Jane Smith |date=7 octobre 2024 |website=Exemple.com |access-date=7 octobre 2024}} </ref>.
 
 ====
 ''On peut aussi écrire ''Étasunien''. Cf. {{"|États-unien}}. ''Le Nouveau Littré'' [logiciel]. Éditions Garnier, Paris, 2007.''
 
-=====note1 =====
+=====cite_note-1 =====
 a voir
