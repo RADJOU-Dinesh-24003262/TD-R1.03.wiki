@@ -1,0 +1,27 @@
+Welcome to the TD-R1.03 wiki!
+
+== Valorant ==
+Valorant, un jeux sorti en 2020, développé par RIOT GAMES depuis 2014 est un FPS (First-person shooter soit en francais Jeu de tir à la première personne ) a connu un large succès dans le monde.
+
+=== Infos générale ===
+* 24 Millions de joueurs Mensuels environ en 2024
+* 2ème le plus streamé et le plus regardé sur Twitch 
+
+
+
+{|
+!header1 !! header2
+|-
+|row1 cell1 || cell2
+|-
+|row2 cell1 || cell2
+|}.
+
+
+les habitants, appelés '' Américains '' depuis le {{s|XX|e}}, sont parfois appelés '' [[États-Uniens]] ''<ref></ref>.
+[[Category:Example]]
+
+====
+''On peut aussi écrire ''Étasunien''. Cf. {{"|États-unien}}. ''Le Nouveau Littré'' [logiciel]. Éditions Garnier, Paris, 2007.''
+
+
