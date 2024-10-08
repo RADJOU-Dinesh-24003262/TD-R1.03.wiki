@@ -43,3 +43,10 @@ C’est un monstre d’intérieur c’est une boite à musique qui va jouer de l
 C’est est un monstre d’intérieur et d’extérieur  elle va hanter chaque joueur chacun à son tour elle va attaquer le joueur qui bouge le plus sa souris en jeu c’est-à-dire le plus apeuré dans le jeu en tout cas c’est comme ça que le jeu l’interprète , le joueur hanté sera le seul à la voir on peut la reconnaitre avec  ses rires et sa respiration il faut éviter à tout prix de rester à proximité , elle attaquera le joueur si celui-ci la regarder plus de 3 fois elle hantera ensuite les autres joueurs ce monstre est de loin le plus flippant et colle parfaitement avec l’ambiance du jeu.
 
 <img src="https://static.wikia.nocookie.net/lethalcompanyzeekerss/images/a/ad/Ghostgirlrender.png/revision/latest/scale-to-width-down/250?cb=20231211091837"/>
+
+
+<br> <br>
+
+====Sources====
+
+[https://github.com/Magueye25 Magueye]
