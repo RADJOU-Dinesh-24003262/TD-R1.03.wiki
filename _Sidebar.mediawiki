@@ -2,6 +2,7 @@
 * [ /Theo-radj/TD-R1.03/wiki Page d'accueil]
 ** [/Theo-radj/TD-R1.03/wiki#lethal-company Des chiffres sur Lethal company]
 **[/Theo-radj/TD-R1.03/wiki#classement-des-meilleurs-jeux-vid%C3%A9os-en-2023 Classement des meilleurs jeux vidéos en 2023]
+**[https://github.com/Theo-radj/TD-R1.03/wiki#t%C3%A9l%C3%A9chargement-du-jeu Téléchargement du jeu]
 ** [/Theo-radj/TD-R1.03/wiki#sources Sources]
 
 
