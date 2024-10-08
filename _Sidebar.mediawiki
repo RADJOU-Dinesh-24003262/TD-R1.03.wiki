@@ -1,20 +1,20 @@
 == Sommaire ==
-* [ https://github.com/Theo-radj/TD-R1.03/wiki Page d'accueil]
-** [https://github.com/Theo-radj/TD-R1.03/wiki#lethal-company Des chiffres sur Lethal company]
-**[https://github.com/Theo-radj/TD-R1.03/wiki#classement-des-meilleurs-jeux-vid%C3%A9os-en-2023 Classement des meilleurs jeux vidéos en 2023]
-** [https://github.com/Theo-radj/TD-R1.03/wiki#sources Sources]
+* [ /wiki Page d'accueil]
+** [/wiki#lethal-company Des chiffres sur Lethal company]
+**[/wiki#classement-des-meilleurs-jeux-vid%C3%A9os-en-2023 Classement des meilleurs jeux vidéos en 2023]
+** [/wiki#sources Sources]
 
 
 * [ /wiki/Le-But-du-jeu But du jeu ]
-* [ https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres Les Monstres]
-** [ https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#les-differents-types-de-monstres Les différents types de montres]
-** [https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#top-5-des-monstres-les-plus-effrayants Top 5 des monstres les plus effrayants]
-***[https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#man-eater Man eater]
-***[https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#bracken Bracken]
-***[https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#coil-head Coil Head]
-***[https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#jester Jester]
-***[https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#ghost-girl Ghost Girl]
-**[https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#sources Sources]
+* [ /wiki/Les-Monstres Les Monstres]
+** [ /wiki/Les-Monstres#les-differents-types-de-monstres Les différents types de montres]
+** [/wiki/Les-Monstres#top-5-des-monstres-les-plus-effrayants Top 5 des monstres les plus effrayants]
+***[/wiki/Les-Monstres#man-eater Man eater]
+***[/wiki/Les-Monstres#bracken Bracken]
+***[/wiki/Les-Monstres#coil-head Coil Head]
+***[/wiki/Les-Monstres#jester Jester]
+***[/wiki/Les-Monstres#ghost-girl Ghost Girl]
+**[/wiki/Les-Monstres#sources Sources]
 
 
 
