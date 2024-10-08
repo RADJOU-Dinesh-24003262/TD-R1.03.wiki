@@ -5,7 +5,7 @@
 ** [https://github.com/Theo-radj/TD-R1.03/wiki#sources Sources]
 
 
-* [ https://github.com/Theo-radj/TD-R1.03/wiki/Le-But-du-jeu But du jeu ]
+* [ wiki/Le-But-du-jeu But du jeu ]
 * [ https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres Les Monstres]
 ** [ https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#les-differents-types-de-monstres Les différents types de montres]
 ** [https://github.com/Theo-radj/TD-R1.03/wiki/Les-Monstres#top-5-des-monstres-les-plus-effrayants Top 5 des monstres les plus effrayants]
