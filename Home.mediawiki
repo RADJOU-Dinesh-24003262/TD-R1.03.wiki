@@ -1,5 +1,9 @@
 = Lethal Company =
-[[File:Example.jpg|thumb|Caption text]]
+
+[[https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/11/screenshot-2023-11-15-165411.jpg|Logo de Lethal Company]]
+
+
+
 Lethal Company est un jeu d'horreur multijoueur, disponible qu'en anglais, créé par [https://www.youtube.com/user/ZeekerssBowser Zeekerss] , un développeur de jeu vidéo connu pour ces jeux sur roblox.
 Ce jeu est est un jeu de survie horreur en vue à la première personne où le joueur est un employé travaillant pour la Compagnie. Ce jeu est basé sur la communication entre joueurs et différentes stratégies pour réussir le jeu.
 Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large succès au près du public en novembre 2024. Ainsi, faisant de lui, le ''meilleur lancement [ https://fr.wikipedia.org/wiki/Steam Steam]'' de l'année 2023. Ce projet a une évaluation ''extrêmement positives'' sur Steam.
@@ -18,6 +22,34 @@ Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large 
 * plus de 640 000 copies vendus 
 * 9.75€ est le prix du jeu 
 
+== Classement des meilleurs jeux vidéos en 2023 ==
+D'après un sondage de senscritique:
+{|
+!Place du jeu !! Nom du jeu
+|-
+|28 || Assassin's Creed: Mirage (2023)
+|-
+|29 || Like a Dragon: Ishin! (2023)
+|-
+|30 || Octopath Traveler II (2023)
+|-
+|31 || '''''Lethal Company'''''
+|-
+|32 || Storyteller (2023)
+|-
+|33 || Humanity (2023)
+|}
+
+
+
+
+
+
+
+
+
+
+
 
 
 === Sources ===
@@ -27,15 +59,8 @@ Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large 
 
 [ https://steamcharts.com/app/1966720 Lethal Company - Steam Charts ]
 
+[https://www.senscritique.com/top/resultats/les_meilleurs_jeux_video_de_2023/3374929 Top des meilleurs jeux vidéo de 2023 - SensCritique]
 
-
-{|
-!header1 !! header2
-|-
-|row1 cell1 || cell2
-|-
-|row2 cell1 || cell2
-|}.
 
 
 
