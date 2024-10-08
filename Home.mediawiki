@@ -11,12 +11,12 @@ Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large 
 
 
 == Des chiffres sur Lethal company ==
-* plus de 180 000 joueurs actifs journaliers en fin 2023 et début 2024
-* plus de 640 000 copies vendus 
-* 9.75€ est le prix du jeu sur steam <ref>wow</ref>
+* plus de 180 000 joueurs actifs journaliers en fin 2023 et début 2024 <ref>[ https://steamcharts.com/app/1966720 Lethal Company - Steam Charts ]</ref>
+* plus de 640 000 copies vendus  <ref>[ https://steamcharts.com/app/1966720 Lethal Company - Steam Charts ]</ref>
+* 9.75€ est le prix du jeu sur steam 
 
 == Classement des meilleurs jeux vidéos en 2023 ==
-D'après un sondage de senscritique <ref></ref> :
+D'après un sondage de senscritique <ref>[https://www.senscritique.com/top/resultats/les_meilleurs_jeux_video_de_2023/3374929 Top des meilleurs jeux vidéo de 2023 - SensCritique]</ref> :
 {|
 !Place du jeu !! Nom du jeu
 |-|-
@@ -54,8 +54,6 @@ Vous pouvez acheter ce jeu sur steam pour 9.75€ ou sinon l'acheter ou sinon le
 
 [https://fr.wikipedia.org/wiki/Lethal_Company Lethal Company — Wikipédia ]
 
-[ https://steamcharts.com/app/1966720 Lethal Company - Steam Charts ]
 
-[https://www.senscritique.com/top/resultats/les_meilleurs_jeux_video_de_2023/3374929 Top des meilleurs jeux vidéo de 2023 - SensCritique]
-
+<references/>
 
