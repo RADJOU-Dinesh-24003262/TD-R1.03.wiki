@@ -1,12 +1,12 @@
-Welcome to the TD-R1.03 wiki!
+= Lethal Compagnie =
 
-== Valorant ==
-Valorant, un jeux sorti en 2020, développé par RIOT GAMES depuis 2014 est un FPS (First-person shooter soit en francais Jeu de tir à la première personne ) a connu un large succès dans le monde.
 
-=== Infos générale <ref>https://activeplayer.io/valorant/ </ref> ===
+
+
+=== Infos générale  ===
 * 24 Millions de joueurs Mensuels environ en 2024
 * 2ème le plus streamé et le plus regardé sur Twitch 
-
+* 
 
 
 {|
