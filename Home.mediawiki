@@ -6,16 +6,14 @@
 
 <span style="color:red;"> Lethal Company </span> est un jeu d'horreur multijoueur, disponible qu'en anglais, créé par [https://www.youtube.com/user/ZeekerssBowser Zeekerss] , un développeur de jeu vidéo connu pour ces jeux sur roblox.
 Ce jeu est est un jeu de survie horreur en vue à la première personne où le joueur est un employé travaillant pour la Compagnie. Ce jeu est basé sur la communication entre joueurs et différentes stratégies pour réussir le jeu.
-Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large succès au près du public en novembre 2024. Ainsi, faisant de lui, le ''meilleur lancement [ https://fr.wikipedia.org/wiki/Steam Steam]'' de l'année 2023. Ce projet a une évaluation ''extrêmement positives'' sur Steam.
-
-
+Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large succès au près du public en novembre 2024. Ainsi, faisant de lui, le ''meilleur lancement [ https://fr.wikipedia.org/wiki/Steam Steam]'' de l'année 2023. Ce projet a une évaluation ''extrêmement positives'' sur Steam. <br>
 
 
 
 == Des chiffres sur Lethal company ==
 * plus de 180 000 joueurs actifs journaliers en fin 2023 et début 2024
 * plus de 640 000 copies vendus 
-* 9.75€ est le prix du jeu 
+* 9.75€ est le prix du jeu sur steam
 
 == Classement des meilleurs jeux vidéos en 2023 ==
 D'après un sondage de senscritique :
@@ -41,7 +39,7 @@ D'après un sondage de senscritique :
 
 
 == Téléchargement du jeu ==
-
+Vous pouvez acheter ce jeu sur steam pour 9.75€ ou sinon l'acheter ou sinon le télécharger sur des sites comme [https://m4ckd0ge-repacks.site/repacks/lethal-company.html celui-ci] en espérant en même temps de ne pas avoir télécharger de virus.
 
 
 
@@ -59,8 +57,5 @@ D'après un sondage de senscritique :
 [ https://steamcharts.com/app/1966720 Lethal Company - Steam Charts ]
 
 [https://www.senscritique.com/top/resultats/les_meilleurs_jeux_video_de_2023/3374929 Top des meilleurs jeux vidéo de 2023 - SensCritique]
-
-
-
 
 
