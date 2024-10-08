@@ -21,6 +21,8 @@ Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large 
 D'après un sondage de senscritique:
 {|
 !Place du jeu !! Nom du jeu
+|-|-
+|... || ...
 |-
 |28 || Assassin's Creed: Mirage (2023)
 |-
@@ -33,6 +35,8 @@ D'après un sondage de senscritique:
 |32 || Storyteller (2023)
 |-
 |33 || Humanity (2023)
+|-
+|... || ...
 |}
 
 
