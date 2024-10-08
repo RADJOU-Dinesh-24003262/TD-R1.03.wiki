@@ -9,13 +9,7 @@ Ce jeu est est un jeu de survie horreur en vue à la première personne où le j
 Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large succès au près du public en novembre 2024. Ainsi, faisant de lui, le ''meilleur lancement [ https://fr.wikipedia.org/wiki/Steam Steam]'' de l'année 2023. Ce projet a une évaluation ''extrêmement positives'' sur Steam.
 
 
-== Sommaire ==
-* [ https://github.com/Theo-radj/TD-R1.03/wiki Page d'accueil]
-** [https://github.com/Theo-radj/TD-R1.03/wiki#lethal-company Des chiffres sur Lethal company]
-**[https://github.com/Theo-radj/TD-R1.03/wiki#classement-des-meilleurs-jeux-vid%C3%A9os-en-2023 Classement des meilleurs jeux vidéos en 2023]
-* [ https://github.com/Theo-radj/TD-R1.03/wiki/Le-But-du-jeu But du jeu ]
-* [ Les difficultés du jeux ]
-** [ Les Monstres ]
+
 
 
 == Des chiffres sur Lethal company ==
