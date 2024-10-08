@@ -1,6 +1,6 @@
 = Lethal Company =
-Lethal Company est un jeu d'horreur multijoueur, disponible qu'en anglais, créé par [https://www.youtube.com/user/ZeekerssBowser Zeekerss] , un développeur de jeu vidéo connu pour ces vidéos youtube sur roblox.
-Ce jeu est est un jeu de survie horreur où le joueur est un employé travaillant pour la Compagnie
+Lethal Company est un jeu d'horreur multijoueur, disponible qu'en anglais, créé par [https://www.youtube.com/user/ZeekerssBowser Zeekerss] , un développeur de jeu vidéo connu pour ces jeux sur roblox.
+Ce jeu est est un jeu de survie horreur où le joueur est un employé travaillant pour la Compagnie.
 Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large succès au près du public en novembre 2024. Ainsi, faisant de lui, le ''meilleur lancement [ https://fr.wikipedia.org/wiki/Steam Steam]'' de l'année 2023. Ce projet a une évaluation ''extrêmement positives'' sur Steam.
 
 
@@ -19,6 +19,9 @@ Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large 
 
 
 
+=== Sources ===
+[https://store.steampowered.com/app/1966720/Lethal_Company/ Lethal Company on Steam]
+[https://fr.wikipedia.org/wiki/Lethal_Company Lethal Company — Wikipédia ]
 
 
 
