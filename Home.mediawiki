@@ -5,7 +5,7 @@
 
 
 <span style="color:red;"> Lethal Company </span> est un jeu d'horreur multijoueur, disponible qu'en anglais, créé par [https://www.youtube.com/user/ZeekerssBowser Zeekerss] , un développeur de jeu vidéo connu pour ces jeux sur roblox.
-Ce jeu est un jeu de survie horreur en vue à la première personne où le joueur incarne un employé travaillant pour la Compagnie. Ce jeu est basé sur la communication entre les joueurs et différentes stratégies pour réussir le jeu. Parfois, vous vous retrouverez dans un bâtiment abandonné cherchant des objets dans le noir. Livré à vous-même, sans aucune défense, et ne sachant pas si vos coéquipiers sont encore en vie ou non, vous essayerez de rentrer dans votre vaisseau en vie avec un maximum d'objets.
+Ce jeu est un jeu de survie horreur en vue à la première personne où le joueur incarne un employé travaillant pour la Compagnie. Ce jeu est basé sur la communication entre les joueurs et différentes stratégies pour réussir le jeu. Parfois, vous vous retrouverez dans un ''bâtiment abandonné'' cherchant des objets ''dans le noir''. Livré à vous-même, ''sans aucune défense'', et ne sachant pas si vos coéquipiers sont encore en vie ou non, '''vous essayerez de rentrer dans votre vaisseau en vie avec un maximum d'objets'''.
 Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large succès au près du public dès novembre 2023 grâce à des streamers connus. Ainsi, faisant de lui, le ''meilleur lancement [ https://fr.wikipedia.org/wiki/Steam Steam]'' de l'année 2023. Ce projet a une évaluation ''extrêmement positives'' sur Steam. <br>
 
 
