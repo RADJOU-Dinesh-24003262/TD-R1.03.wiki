@@ -1,12 +1,27 @@
 = Lethal Company =
-Lethal Company, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large succès au près du public en novembre 2024. Ainsi, faisant de lui, le ''meilleur lancement [ https://fr.wikipedia.org/wiki/Steam Steam]'' de l'année 2023.
+
+Lethal Company est un jeu d'horreur multijoueur, disponible qu'en anglais, créé par [https://www.youtube.com/user/ZeekerssBowser Zeekerss] , un développeur de jeu vidéo connu pour ces vidéos youtube sur roblox.
+Ce jeu est est un jeu de survie horreur où le joueur est un employé travaillant pour la Compagnie
+Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large succès au près du public en novembre 2024. Ainsi, faisant de lui, le ''meilleur lancement [ https://fr.wikipedia.org/wiki/Steam Steam]'' de l'année 2023. Ce projet a une évaluation ''extrêmement positives'' sur Steam.
+
+
+== Sommaire ==
+* [ Page d'accueil]
+** [ Des chiffres sur Lethal company]
+* [ But du jeu ]
+* [ Les difficultés du jeux ]
+** [ Les Monstres ]
+
+
+=== Des chiffres sur Lethal company ===
+* plus de 180 000 joueurs actifs journaliers en fin 2023 et début 2024
+* plus de 640 000 copies vendus 
+* 9.75€ est le prix du jeu 
 
 
 
-=== Des chiffres sur Lethal company===
-* plus de 190 000 joueurs actifs journaliers en fin 2023 et début 2024
-* 
-* 
+
+
 
 
 {|
@@ -19,5 +34,4 @@ Lethal Company, sorti en octobre 2023 en accès anticipé sur Windows, a connu u
 
 
 
-=====cite_note-1=====
-[https://activeplayer.io/valorant/ Les chiffres sur Valorant ]
+
