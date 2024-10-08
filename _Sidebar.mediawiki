@@ -1,5 +1,5 @@
 == Sommaire ==
-* [ /Theo-radj//TD-R1.03/wiki Page d'accueil]
+* [ /Theo-radj/TD-R1.03/wiki Page d'accueil]
 ** [/wiki#lethal-company Des chiffres sur Lethal company]
 **[/wiki#classement-des-meilleurs-jeux-vid%C3%A9os-en-2023 Classement des meilleurs jeux vidéos en 2023]
 ** [/wiki#sources Sources]
