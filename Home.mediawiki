@@ -7,7 +7,7 @@ Ce jeu, sorti en octobre 2023 en accès anticipé sur Windows, a connu un large 
 == Sommaire ==
 * [ https://github.com/Theo-radj/TD-R1.03/wiki Page d'accueil]
 ** [https://github.com/Theo-radj/TD-R1.03/wiki#lethal-company Des chiffres sur Lethal company]
-* [ But du jeu ]
+* [ https://github.com/Theo-radj/TD-R1.03/wiki/Le-But-du-jeu But du jeu ]
 * [ Les difficultés du jeux ]
 ** [ Les Monstres ]
 
