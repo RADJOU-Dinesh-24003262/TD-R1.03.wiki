@@ -1,0 +1,1 @@
+[https://fr.wikipedia.org/wiki/Lethal_Company [Lethal Company — Wikipédia](https://fr.wikipedia.org/wiki/Lethal_Company)
