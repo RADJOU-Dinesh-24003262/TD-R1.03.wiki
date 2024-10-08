@@ -1,4 +1,4 @@
-==LES DIFFERENTS TYPES DE MONSTRES==
+==Les différents types de montres==
 Il existe 2 type distinct de monstre, il y’a premièrement les monstres d’intérieur, c’est-à-dire qu’ils ne pourront être aperçu qu’à l’intérieur. Puis, Il y a aussi les monstres d'extérieur qui ne seront visible qu'a l'extérieur et non à l'intérieur.
 Il existe aussi un 3eme type ce sont les hybrides ils peuvent être à la fois à l’extérieur et à l’intérieur.
 Il y’a au total 27 monstres en comptant les hybrides, ceux d'intérieur et d'extérieur.
