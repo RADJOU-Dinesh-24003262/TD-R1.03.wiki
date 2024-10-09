@@ -4,7 +4,7 @@ Dans ''Lethal Company'' il y'a plusieurs objets qui peuvent servir pour amélior
 Dans les objets les plus utiles on peut retrouver : 
 
 
-===Lampes torches===
+=== Lampes torches===
 Les lampes torches permettent de ''s'éclairer à l'intérieur'' de l'usine abandonnée ou même lorsque la luminosité est basse. Ainsi, on peut ''améliorer notre visibilité'' et ainsi, éviter les dangers.
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKMWyoH-EiAfio6grjdAS-ZudsV0nEoOiUCg&s"/>
