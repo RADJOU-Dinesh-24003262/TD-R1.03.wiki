@@ -20,7 +20,7 @@
 
 
 * [/Theo-radj/TD-R1.03/wiki/Les-Différent-objets-du-jeu Les Différent objets du jeu ]
-** [/Theo-radj/TD-R1.03/wiki/Les-Diff%C3%A9rent-objets-du-jeu#objets-utiles-dans-lethal-company Les objets utiles]
+** [/Theo-radj/TD-R1.03/wiki/Les-Diff%C3%A9rent-objets-du-jeu#objets-utiles-dans-lethal-company Les Objets Utiles]
 ***[ /Theo-radj/TD-R1.03/wiki/Les-Diff%C3%A9rent-objets-du-jeu#lampes-torches Lampes torches]
 ***[ /Theo-radj/TD-R1.03/wiki/Les-Diff%C3%A9rent-objets-du-jeu#pelles Pelles]
 ***[ /Theo-radj/TD-R1.03/wiki/Les-Diff%C3%A9rent-objets-du-jeu#talkie-walkie Talkie-Walkie]
