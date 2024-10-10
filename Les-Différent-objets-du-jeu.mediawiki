@@ -26,5 +26,8 @@ comment parler des objets sans parler des talkie walkie, cet objet permet de ''c
 il existe encore une vingtaine d'objet disponible dans le jeu. Chacun est unique en son genre, certains font juste partie du décor. Voici quelques mentions honorables : 
 * ''Les Boombox'': ces radios permettent de jouer de la musique directement en jeu, cela permet d'établir une bonne ambiance. Cependant, cet objet produit du bruit dans le jeu qui peut attirer des monstres.
 * ''Le Jetpack'': objet très sympa permettant de se transporter rapidement, mais il est assez difficile à prendre en main et il n'est pas très intuitif, mais cet objet peut donner lieu à des moments très drôles.
+<br> <br>
 
+====Sources====
 
+Magueye
