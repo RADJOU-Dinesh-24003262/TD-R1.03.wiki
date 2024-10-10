@@ -43,16 +43,7 @@ Vous pouvez acheter ce jeu sur steam pour 9.75  ou sinon l'acheter ou sinon le t
 
 
 
-
-
-
-
-
-
 === Sources ===
 
 <references/>
 
-```stl
-https://github.com/Theo-radj/TD-R1.03/blob/main/employee_like_figure.stl
-```
