@@ -1,15 +1,57 @@
 ==Les différents types de montres==
-Il existe 2 types distinct de monstres: premièrement, les monstres d’intérieur, c’est-à-dire qu’ils ne pourront être aperçu qu’à l’intérieur. Puis, les monstres d'extérieur qui ne seront visible qu'à l'extérieur et non à l'intérieur.
+Il existe 2 types distinct de monstres: premièrement, les monstres d’intérieur, c’est-à-dire qu’ils ne pourront être aperçu qu’à l’intérieur de l'usine. Puis, les monstres d'extérieur qui ne seront visible qu'à l'extérieur, souvent lors des fins de journées.
 Il existe également un troisième type, les hybrides. ils peuvent être à la fois à l’extérieur et à l’intérieur.
 Il y’a au total 27 monstres en comptant les hybrides, ceux d'intérieur et d'extérieur.
 
 
 <img src="https://static.wikia.nocookie.net/lethalcompanyzeekerss/images/0/02/Creature_Collection.jpeg/revision/latest?cb=20240320172216"/>
 
+<br>
+==Les 27 Monstres présents dans le jeu==
+```mermaid
+graph TB
+  subgraph Monstres
+
+    subgraph Intérieures
+        B1(Coiffeur)
+        B2(Bracken)
+        B3(Araignée de bunker)
+        B4(Majordome)
+        B5(Coil-Head)
+        B6(Fille fantôme)
+        B7(Insecte syllogomane)
+        B8(Hygrodère)
+        B9(Jester)
+        B10(Mangeur d'Homme)
+        B11(Masqué)
+        B12(Casse-noisette)
+        B13(Puce piégeuse)
+        B14(Lézard à spore)
+        B15(Thumper)
+    end
+
+    subgraph Extérieures
+        C1(Chien sans yeux)
+        C2(Faucon babouin)
+        C3(Gardien de la forêt)
+        C4(Léviathan Terrestre)
+        C5(Renard kidnappeur)
+        C6(Vieil Oiseau)
+    end
+
+    subgraph Diurnes
+        D1(Abeille électrique)
+        D2(Manticoil)
+        D3(Criquet errant)
+        D4(Serpent tulipe)
+        D5(Linceul inutile)
+    end
+
+    
+  end
+```
+
 <br> <br>
-
-
-
 ==Top 5 des monstres les plus effrayants==
 === Man eater ===
 Le « mangeur d’hommes » est un monstre qui comme son nom l'indique, mange des hommes. Il a une mécanique particulière:  au début, il va suivre le joueur, mais peut se mettre à pleurer. On peut le porter et le bercer comme un bébé. s'il continue de pleurer pendant un certain temps, il va commencer à se transformer en une sorte d’araignée qui va poursuivre tous les joueurs(euse) présent. Il peut aussi sortir de l’intérieur pour nous chasser de l’extérieur jusqu’au vaisseau. Il est en cinquième position dû à son design assez terrifiant et des cris qu’il pousse lorsqu'il nous chasse. <br>
@@ -50,5 +92,11 @@ C’est est un monstre d’intérieur et d’extérieur. Elle hantera chaque jou
 ====Sources====
 
 [https://github.com/Magueye25 Magueye]
+
+[https://jojozhuang.github.io/tutorial/mermaid-cheat-sheet/ Mermaid Cheat Sheet @ https://jojozhuang.github.io]
+
+[https://mermaid.js.org/syntax/flowchart.html Theme Configuration | Mermaid]
+
+[https://lethal-company.fandom.com/fr/wiki/Bestiaire# Bestiaire ]
 
 
