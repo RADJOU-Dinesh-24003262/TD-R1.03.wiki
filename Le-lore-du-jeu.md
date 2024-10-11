@@ -1,0 +1,1 @@
+Lethal Company est un jeu qui regorge d'histoire meme si a premiere vue one le croirais pas 
