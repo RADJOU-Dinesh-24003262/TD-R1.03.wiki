@@ -82,7 +82,7 @@ Ce monstre d’intérieur est une boîte à musique qui joue une mélodie pendan
 
 <br> <br>
 === Ghost Girl ===
-C’est est un monstre d’intérieur et d’extérieur. Elle hantera chaque joueur chacun à son tour et ensuite, attaquera le joueur qui bouge le plus la souris en jeu, c’est-à-dire le joueurs le plus apeuré. Le joueur hanté sera le seul à la voir. On peut la reconnaitre à ses rires et sa respiration. Il faut éviter, à tout prix, de rester à proximité, car elle attaquera le joueur si celui-ci la regarder plus de 3 fois. Elle hantera ensuite les autres joueurs. Ce monstre est de loin le plus flippant et colle à parfaitement avec l’ambiance du jeu.
+C’est est un monstre d’intérieur et d’extérieur. Elle hantera chaque joueur chacun à son tour en prenant un joueur au hasard le joueur qui a par exemple bouger le plus sa souris gagne des sortes de point ce qui fait que la petite fille aura plus de chance de le hanter en premier et ensuite. Le joueur hanté sera le seul à la voir. On peut la reconnaitre à ses rires et sa respiration. Il faut éviter, à tout prix, de rester à coté d'elle car si on s'approche trop il y'a 85 % de chance qu'elle commence à nous pourchasser (on meurt sur le coup du contact), car elle attaquera le joueur si celui-ci la regarder plusieurs fois à savoir que si nous ne la regardons jamais elle ne nous attaquera pas donc il faut garder à l'esprit d'essayer de ne jamais la regarder. Elle hantera ensuite les autres joueurs. Ce monstre est de loin le plus flippant et colle à parfaitement avec l’ambiance du jeu.
 
 <img src="https://static.wikia.nocookie.net/lethalcompanyzeekerss/images/a/ad/Ghostgirlrender.png/revision/latest/scale-to-width-down/250?cb=20231211091837"/>
 
