@@ -5,12 +5,17 @@
 **[https://github.com/Theo-radj/TD-R1.03/wiki#t%C3%A9l%C3%A9chargement-du-jeu Téléchargement du jeu]
 ** [/Theo-radj/TD-R1.03/wiki#sources Sources]
 
+<br>
 
 * [ /Theo-radj/TD-R1.03/wiki/Le-But-du-jeu But du jeu ]
+
+<br>
 
 *[/Theo-radj/TD-R1.03/wiki/Les-Planètes Les Planètes]
 **[/Theo-radj/TD-R1.03/wiki/Les-Planètes#les-différentes-planètes Les Différentes Planètes]
 [/Theo-radj/TD-R1.03/wiki/Les-Planètes#les-3-planètes-cachées Les 3 Planètes cachées]
+
+<br>
 
 * [ /Theo-radj/TD-R1.03/wiki/Les-Monstres Les Monstres]
 ** [ /Theo-radj/TD-R1.03/wiki/Les-Monstres#les-differents-types-de-monstres Les différents types de montres]
@@ -22,7 +27,7 @@
 ***[/Theo-radj/TD-R1.03/wiki/Les-Monstres#ghost-girl Ghost Girl]
 **[/Theo-radj/TD-R1.03/wiki/Les-Monstres#sources Sources]
 
-
+<br>
 
 * [/Theo-radj/TD-R1.03/wiki/Les-Différent-objets-du-jeu Les Différent objets du jeu ]
 ** [/Theo-radj/TD-R1.03/wiki/Les-Diff%C3%A9rent-objets-du-jeu#objets-utiles-dans-lethal-company Les Objets Utiles]
