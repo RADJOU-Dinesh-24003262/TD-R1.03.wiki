@@ -7,7 +7,7 @@ Il y’a au total 27 monstres en comptant les hybrides, ceux d'intérieur et d'e
 <img src="https://static.wikia.nocookie.net/lethalcompanyzeekerss/images/0/02/Creature_Collection.jpeg/revision/latest?cb=20240320172216"/>
 
 <br>
-===Les 27 Monstres présents dans le jeu===
+===Les 27 Monstres présents dans le jeu :===
 ```mermaid
 graph TB;
   subgraph Monstres
