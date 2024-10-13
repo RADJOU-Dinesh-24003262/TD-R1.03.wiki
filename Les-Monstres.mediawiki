@@ -12,20 +12,17 @@ Il y’a au total 27 monstres en comptant les hybrides, ceux d'intérieur et d'e
 graph TB;
   subgraph Monstres
 
-    subgraph Intérieures
+    subgraph Intérieurs
         A(Le Barber)
         B(Bracken)
         C(Araignée de bunker)
         D(Majordome)
         E(Coil-Head)
-        F(Fille fantôme)
-        G(Insecte syllogomane)
+        G(Hoarding Bug)
         H(Hygrodère)
         I(Jester)
-        J(Mangeur d'Homme)
-        K(Masqué)
         L(Casse-noisette)
-        M(Puce piégeuse)
+        M(Snare Flea)
         N(Lézard à spore)
         O(Thumper)
     end
@@ -37,17 +34,21 @@ graph TB;
         S(Léviathan Terrestre)
         T(Renard kidnappeur)
         U(Vieil Oiseau)
-    end
-
-    subgraph Diurnes
         V(Abeille électrique)
         W(Manticoil)
-        X(Criquet errant)
-        Y(Serpent tulipe)
+        X(Criquet )
         Z(Linceul inutile)
+
     end
 
-    
+    subgraph Hybride_Intérieur_et_Extérieur
+        J(Mangeur d'Homme)
+        Y(Serpent tulipe)
+        K(Le Masqué)
+        F(Fille fantôme)
+    end
+
+
   end
 ```
 
