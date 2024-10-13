@@ -13,7 +13,7 @@ graph TB;
   subgraph Monstres
 
     subgraph Intérieures
-        A(Coiffeur)
+        A(Le Barber)
         B(Bracken)
         C(Araignée de bunker)
         D(Majordome)
