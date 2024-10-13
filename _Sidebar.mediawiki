@@ -7,6 +7,11 @@
 
 
 * [ /Theo-radj/TD-R1.03/wiki/Le-But-du-jeu But du jeu ]
+
+*[/Theo-radj/TD-R1.03/wiki/Les-Planètes Les Planètes]
+**[/Theo-radj/TD-R1.03/wiki/Les-Planètes#les-différentes-planètes Les Différentes Planètes]
+[/Theo-radj/TD-R1.03/wiki/Les-Planètes#les-3-planètes-cachées Les 3 Planètes cachées]
+
 * [ /Theo-radj/TD-R1.03/wiki/Les-Monstres Les Monstres]
 ** [ /Theo-radj/TD-R1.03/wiki/Les-Monstres#les-differents-types-de-monstres Les différents types de montres]
 ** [/Theo-radj/TD-R1.03/wiki/Les-Monstres#top-5-des-monstres-les-plus-effrayants Top 5 des monstres les plus effrayants]
